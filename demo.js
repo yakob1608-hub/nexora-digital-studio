@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-demo-contact]').forEach(el=>el.addEventListener('click',()=>{const subject=encodeURIComponent('Website enquiry');const body=encodeURIComponent('Hello NEXORA, I would like to discuss a website project.');window.location.href='mailto:hello@nexora.et?subject='+subject+'&body='+body;}));
