@@ -1,22 +1,21 @@
-# Grill District — Burger Restaurant Website
+# Jabel. — Burger Restaurant Website
 
-A standalone, responsive burger restaurant website concept built with semantic HTML, CSS and vanilla JavaScript.
+A responsive multi-page burger restaurant website concept styled from the supplied Jabel UI reference.
 
-## Features
-- Restaurant-focused homepage, menu, story and visit/contact sections
-- Responsive mobile navigation and layouts
-- Sample menu with illustrative ETB prices
-- Lightweight static site; no framework or build step required
+## Pages
+- Home: cream-and-gold photo-led landing page and featured burger cards.
+- Menu: filterable burgers, sides and drinks with add-to-basket controls.
+- Reservation: responsive reservation enquiry form with client-side validation.
+- About Us: restaurant story and brand values.
 
-## Local development
-Open `index.html` in a browser, or run a local static server:
+## Interactions
+- Shared desktop and mobile navigation.
+- Front-end basket with add/remove quantity controls and subtotal.
+- Menu category filtering.
+- Reservation form confirmation shown in-page.
 
-```bash
-npx serve .
-```
+## Demo limitations
+The brand name, menu, prices and restaurant details are sample content. The basket does not connect to an ordering backend or payment provider. The reservation form does not submit to a restaurant or confirm a booking. Replace sample details and connect real services before launch.
 
-## Before using for a real restaurant
-Replace the sample menu/prices, restaurant address, opening hours, phone/WhatsApp and enquiry email with verified business details. Do not publish placeholder details as real contact information.
-
-## Deployment
-Deploy the repository root to Vercel. Framework preset: Other. Build command: blank. Output directory: `.`.
+## Run locally
+Open `index.html` or run `npx serve .`.
