@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171613">
-  <meta name="description" content="Grill District — bold burgers, fresh sides and good times. Explore the menu and find your next favorite.">
-  <title>Grill District — Burgers, Sides & Good Times</title>
+  <meta name="theme-color" content="#f5efe4">
+  <meta name="description" content="Grill District — proper burgers, loaded sides and good times in Addis Ababa.">
+  <title>Grill District — Proper Burgers. No Shortcuts.</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,65 +13,70 @@
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <div class="topline"><span><i></i> FRESH OFF THE GRILL</span><span>ADDIS ABABA · ETHIOPIA</span><span>GOOD FOOD. NO SHORTCUTS.</span></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Grill District home"><span class="brand-icon">G</span><span>GRILL<br><b>DISTRICT.</b></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Find us</a>
+  <div class="announcement"><span>GOOD FOOD, GOOD MOOD.</span><span>MADE FRESH IN ADDIS ABABA <b>✳</b></span><a href="#menu">SEE THE MENU <span>↗</span></a></div>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Grill District home"><span class="logo-mark">G<span>✳</span></span><span class="logo-type">GRILL<br><b>DISTRICT</b></span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a><a href="#menu">Our menu</a><a href="#story">Our story</a><a href="#visit">Find us</a>
     </nav>
-    <a class="header-order" href="#visit">ORDER / VISIT <span>↗</span></a>
+    <a class="header-cta" href="#menu">GET YOUR BURGER <span>↗</span></a>
   </header>
 
   <main id="home">
     <section class="hero">
       <div class="hero-copy">
-        <div class="eyebrow"><span></span> BURGERS · SIDES · GOOD TIMES</div>
-        <h1>BUILT FOR<br>THE <em>CRAVING.</em></h1>
-        <p>Big flavor. Fresh ingredients. No shortcuts. Come hungry and leave happy.</p>
-        <div class="hero-actions"><a class="button button-hot" href="#menu">EXPLORE THE MENU <span>↘</span></a><a class="button button-outline" href="#visit">FIND YOUR DISTRICT <span>↗</span></a></div>
-        <div class="hero-meta"><div><b>100%</b><span>MADE TO ORDER</span></div><div><b>BIG</b><span>FLAVOR ENERGY</span></div><div><b>GOOD</b><span>VIBES ONLY</span></div></div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span> THE NEIGHBORHOOD BURGER SPOT</div>
+        <h1>GOOD MOOD.<br><em>GREAT</em> BURGERS.</h1>
+        <p class="hero-description">Big, juicy, made-to-order burgers. Fresh ingredients, proper flavor, and absolutely no sad bites.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#menu">EXPLORE THE MENU <span>↘</span></a><a class="text-link" href="#story">A LITTLE ABOUT US <span>↗</span></a></div>
+        <div class="hero-proof"><span class="proof-icon">✳</span><div><b>MADE FRESH. SERVED HAPPY.</b><small>Good ingredients make a big difference.</small></div></div>
       </div>
-      <div class="hero-art" aria-label="Illustrated stacked burger">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="burger-art"><div class="bun-top"></div><div class="lettuce"></div><div class="cheese"></div><div class="patty"></div><div class="sauce"></div><div class="bun-bottom"></div></div>
-        <span class="art-sticker">HOT<br>& FRESH</span><span class="art-caption">THE DISTRICT STACK / 001</span>
-        <span class="spark spark-one">✳</span><span class="spark spark-two">✳</span>
+      <div class="hero-visual">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1400&q=88" alt="A freshly made double cheeseburger with lettuce and tomato">
+        <div class="image-sticker"><span>THE</span><b>GOOD<br>STUFF</b><span>✳ EST. FOR FLAVOR</span></div>
+        <div class="hero-image-caption"><span>01 / THE DISTRICT CLASSIC</span><span>FRESH OFF THE GRILL</span></div>
       </div>
-      <div class="hero-side-note">GOOD FOOD<br>BRINGS US<br>TOGETHER.</div>
+      <div class="hero-bottom"><span>BURGERS THAT BRING PEOPLE TOGETHER</span><span>SCROLL TO GET HUNGRY ↓</span></div>
     </section>
 
-    <div class="marquee"><div>FRESH OFF THE GRILL <b>✳</b> BIG FLAVOR <b>✳</b> NO SHORTCUTS <b>✳</b> GOOD TIMES <b>✳</b> FRESH OFF THE GRILL <b>✳</b> BIG FLAVOR <b>✳</b> NO SHORTCUTS <b>✳</b> GOOD TIMES <b>✳</b></div></div>
+    <section class="ticker" aria-label="Our promise"><div>FRESH INGREDIENTS <b>✳</b> BIG FLAVOR <b>✳</b> GOOD TIMES <b>✳</b> NO SHORTCUTS <b>✳</b> FRESH INGREDIENTS <b>✳</b> BIG FLAVOR <b>✳</b> GOOD TIMES <b>✳</b></div></section>
 
-    <section class="menu-section section-wrap" id="menu">
-      <div class="section-top"><div><div class="eyebrow dark"><span></span> THE LINE-UP</div><h2>MEET YOUR<br>NEW <em>FAVORITE.</em></h2></div><p>Simple ingredients. Serious flavor. Pick your favorite and make it a meal.</p></div>
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><span class="eyebrow-dot"></span> THE GOOD STUFF</div><h2>WHAT'S YOUR<br><em>BURGER MOOD?</em></h2></div>
+        <div class="heading-aside"><p>From the first bite to the last fry. Find your favorite, grab your people, and make a meal of it.</p><a class="text-link" href="#visit">HOW TO FIND US <span>↗</span></a></div>
+      </div>
       <div class="menu-grid">
-        <article class="menu-card featured"><div class="food-art food-classic"><span class="food-number">01</span><div class="mini-burger"><i></i><i></i><i></i><i></i></div><span class="food-tag">THE CLASSIC</span></div><div class="menu-card-info"><div><h3>District Classic</h3><p>Beef patty, cheddar, crisp lettuce, house sauce.</p></div><strong>ETB 450</strong></div></article>
-        <article class="menu-card"><div class="food-art food-double"><span class="food-number">02</span><div class="mini-burger double"><i></i><i></i><i></i><i></i><i></i></div><span class="food-tag">DOUBLE TROUBLE</span></div><div class="menu-card-info"><div><h3>Double Stack</h3><p>Two juicy patties, melted cheese, pickles.</p></div><strong>ETB 620</strong></div></article>
-        <article class="menu-card"><div class="food-art food-chicken"><span class="food-number">03</span><div class="mini-burger chicken"><i></i><i></i><i></i><i></i></div><span class="food-tag">CHICKEN CLUB</span></div><div class="menu-card-info"><div><h3>Smoky Chicken</h3><p>Grilled chicken, crunchy slaw, smoky mayo.</p></div><strong>ETB 490</strong></div></article>
-        <article class="menu-card"><div class="food-art food-fries"><span class="food-number">04</span><div class="fries-art"><i></i><i></i><i></i><i></i><i></i></div><span class="food-tag">SIDE KICK</span></div><div class="menu-card-info"><div><h3>Loaded Fries</h3><p>Crispy fries, cheese, house seasoning.</p></div><strong>ETB 260</strong></div></article>
+        <article class="menu-card menu-card-large"><a href="#visit" class="menu-photo"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=85" alt="Classic cheeseburger with fresh toppings"><span class="photo-index">01 / HOUSE FAVORITE</span><span class="photo-arrow">↗</span></a><div class="menu-info"><div><h3>District Classic</h3><p>Beef patty, cheddar, crisp lettuce, tomato & house sauce.</p></div><strong>ETB 450</strong></div></article>
+        <article class="menu-card"><a href="#visit" class="menu-photo"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=85" alt="Stacked double burger"><span class="photo-index">02 / DOUBLE THE JOY</span><span class="photo-arrow">↗</span></a><div class="menu-info"><div><h3>Double Stack</h3><p>Two beef patties, double cheddar, pickles & signature sauce.</p></div><strong>ETB 620</strong></div></article>
+        <article class="menu-card"><a href="#visit" class="menu-photo"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=900&q=85" alt="Crispy chicken burger"><span class="photo-index">03 / CRUNCH TIME</span><span class="photo-arrow">↗</span></a><div class="menu-info"><div><h3>Smoky Chicken</h3><p>Crispy chicken, crunchy slaw & smoky mayo.</p></div><strong>ETB 490</strong></div></article>
       </div>
-      <p class="menu-footnote">Sample menu and prices for this website concept. Confirm final items and prices with the restaurant before launch.</p>
+      <div class="menu-bottom"><span>MADE WITH CARE. EATEN WITH BOTH HANDS.</span><span>SIDES & EXTRAS AVAILABLE IN STORE <b>✳</b></span></div>
+      <p class="sample-note">Menu items and prices are illustrative placeholders for this website concept.</p>
     </section>
 
-    <section class="story-section" id="story">
-      <div class="story-art"><div class="story-circle">GD<span>✳</span></div><span class="story-side">MADE WITH PURPOSE / SERVED WITH PRIDE</span></div>
-      <div class="story-copy"><div class="eyebrow"><span></span> A LITTLE ABOUT US</div><h2>GOOD FOOD.<br>BETTER <em>MOOD.</em></h2><p>We believe a great burger is more than a meal. It's the first bite, the messy fingers, the extra fries and the people around the table.</p><p>That's why we keep it fresh, keep it simple and put the good stuff first. Pull up a seat. There's room for one more.</p><a class="story-link" href="#visit">COME HUNGRY <span>↗</span></a></div>
+    <section class="feature">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=1200&q=85" alt="Freshly prepared burger and fries on a table"><span class="feature-stamp">GOOD<br>FOOD<br>ONLY ✳</span></div>
+      <div class="feature-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> NOT JUST ANOTHER BURGER</div><h2>WE TAKE<br>OUR <em>BURGERS</em><br>SERIOUSLY.<br>OURSELVES? NOT SO MUCH.</h2><p>We’re here for the big first bite, the extra napkins, the “let’s get one more” and the people you share it all with. No fuss. Just food worth coming back for.</p><a class="btn btn-light" href="#visit">COME HANG OUT <span>↗</span></a></div>
     </section>
 
-    <section class="visit-section section-wrap" id="visit">
-      <div class="visit-heading"><div class="eyebrow dark"><span></span> YOUR TABLE IS WAITING</div><h2>FIND YOUR<br><em>DISTRICT.</em></h2><p>Good burgers are better together. Find us, bring your people and we'll take care of the rest.</p></div>
-      <div class="visit-details">
-        <div class="detail-row"><span>01 / LOCATION</span><div><h3>Come say hello.</h3><p>[Add restaurant address, Addis Ababa]</p></div><span class="detail-icon">↗</span></div>
-        <div class="detail-row"><span>02 / HOURS</span><div><h3>When we're grilling.</h3><p>[Add opening days and hours]</p></div><span class="detail-icon">◷</span></div>
-        <div class="detail-row"><span>03 / ORDER</span><div><h3>Make it a burger night.</h3><p>[Add restaurant phone / WhatsApp]</p></div><span class="detail-icon">↗</span></div>
-        <a class="button button-dark" href="mailto:hello@example.com?subject=Grill%20District%20enquiry">SEND AN ENQUIRY <span>↗</span></a>
-        <p class="contact-note">Contact details are placeholders and must be replaced with the restaurant's real information.</p>
+    <section class="promise section" id="story">
+      <div class="promise-intro"><div class="eyebrow dark"><span class="eyebrow-dot"></span> OUR KIND OF PLACE</div><h2>THE SECRET<br>IS <em>NO SECRET.</em></h2><p>Start with good ingredients. Make it fresh. Serve it with a smile. It's not complicated — it's just how burgers should be.</p></div>
+      <div class="promise-list">
+        <article><span>01</span><div><h3>FRESH, ALWAYS.</h3><p>Good food starts with ingredients we're proud to put on your plate.</p></div><b>✳</b></article>
+        <article><span>02</span><div><h3>MADE TO ORDER.</h3><p>Your burger deserves more than a quick warm-up. We make every bite count.</p></div><b>✳</b></article>
+        <article><span>03</span><div><h3>ROOM FOR EVERYONE.</h3><p>Bring your friends, your family, or just your appetite. There's a seat for you.</p></div><b>✳</b></article>
       </div>
     </section>
-    <section class="final-cta"><span>ONE MORE BITE?</span><h2>YOU KNOW<br>YOU <em>WANT IT.</em></h2><a href="#menu" class="button button-hot">BACK TO THE MENU <span>↑</span></a></section>
+
+    <section class="visit" id="visit">
+      <div class="visit-main"><div class="eyebrow"><span class="eyebrow-dot"></span> COME FIND YOUR NEW FAVORITE</div><h2>YOUR TABLE<br>IS <em>WAITING.</em></h2><p>Good burgers taste even better with good company. Come through and say hello.</p><a class="btn btn-primary" href="mailto:hello@example.com?subject=Grill%20District%20enquiry">GET IN TOUCH <span>↗</span></a></div>
+      <div class="visit-card"><div class="visit-card-top"><span>GRILL DISTRICT / ADDIS</span><span>✳</span></div><div class="visit-row"><small>FIND US</small><b>[Restaurant address, Addis Ababa]</b></div><div class="visit-row"><small>OPENING HOURS</small><b>[Add opening days & hours]</b></div><div class="visit-row"><small>CALL / WHATSAPP</small><b>[Add restaurant phone number]</b></div><div class="visit-card-bottom">GOOD FOOD IS CLOSER THAN YOU THINK.</div></div>
+    </section>
   </main>
-  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-icon">G</span><span>GRILL<br><b>DISTRICT.</b></span></a><span>BURGERS · SIDES · GOOD TIMES</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> GRILL DISTRICT. ALL GOOD.</small></footer>
+
+  <footer class="footer"><a class="logo footer-logo" href="#home"><span class="logo-mark">G<span>✳</span></span><span class="logo-type">GRILL<br><b>DISTRICT</b></span></a><span class="footer-note">BURGERS · SIDES · GOOD TIMES</span><a href="#home" class="back-top">BACK TO TOP ↑</a><small>© <span id="year"></span> GRILL DISTRICT. ALL GOOD.</small></footer>
   <script src="/script.js"></script>
 </body>
 </html>
