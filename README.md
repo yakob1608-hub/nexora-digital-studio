@@ -1,21 +1,22 @@
-# Jabel. — Burger Restaurant Website
+# Jabel Burger House — Full Restaurant Website Demo
 
-A responsive multi-page burger restaurant website concept styled from the supplied Jabel UI reference.
+A full-width, responsive, multi-page restaurant website using the supplied Jabel cream-and-gold visual direction and real food photography.
 
 ## Pages
-- Home: cream-and-gold photo-led landing page and featured burger cards.
-- Menu: filterable burgers, sides and drinks with add-to-basket controls.
-- Reservation: responsive reservation enquiry form with client-side validation.
-- About Us: restaurant story and brand values.
+- `index.html`: full landing page with hero photography, featured products, restaurant story, reviews, and visit CTA.
+- `menu.html`: 12 products across burgers, sides and drinks with category filters and add-to-bag actions.
+- `about.html`: brand story, food philosophy and values.
+- `reservation.html`: booking form with date validation and locally saved demo requests.
+- `checkout.html`: delivery details, cash-on-delivery / pickup selection, fee calculation and demo order confirmation.
 
-## Interactions
-- Shared desktop and mobile navigation.
-- Front-end basket with add/remove quantity controls and subtotal.
-- Menu category filtering.
-- Reservation form confirmation shown in-page.
+## Demo interactions
+- Persistent basket shared between pages using browser localStorage.
+- Quantity controls, subtotal, delivery fee waiver for orders of ETB 1,500 or more, and checkout summary.
+- Demo orders and reservation requests are stored in the current browser only.
+- Responsive navigation and menu category filtering.
 
-## Demo limitations
-The brand name, menu, prices and restaurant details are sample content. The basket does not connect to an ordering backend or payment provider. The reservation form does not submit to a restaurant or confirm a booking. Replace sample details and connect real services before launch.
+## Important
+This is a front-end demo. No real restaurant receives orders or reservations. No payment is collected. Order and reservation data stays in localStorage on the device/browser where it was entered. Restaurant identity, contact details, address, hours, menu and ETB prices are fictional demo content.
 
 ## Run locally
-Open `index.html` or run `npx serve .`.
+Open `index.html` or run `npx serve .` from the project directory.
